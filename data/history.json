@@ -1,19 +1,5 @@
 [
   {
-    "time": "2026-11-17T01:03:23.592Z",
-    "ticker": "XAUUSD",
-    "signal": "NEUTRAL",
-    "price": "3856.78",
-    "bull_score": 0,
-    "bear_score": 2,
-    "buy_pressure_pct": "45.00",
-    "sell_pressure_pct": "55.00",
-    "rsi": "49.11",
-    "macd_hist": "0.4004",
-    "trend": "DOWN",
-    "volume_source": "candle_direction_fallback"
-  },
-  {
     "time": "2026-11-17T09:08:55.481Z",
     "ticker": "XAUUSD",
     "signal": "NEUTRAL",
@@ -1396,6 +1382,20 @@
     "sell_pressure_pct": "55.00",
     "rsi": "38.54",
     "macd_hist": "0.1524",
+    "trend": "DOWN",
+    "volume_source": "candle_direction_fallback"
+  },
+  {
+    "time": "2026-12-22T01:51:08.329Z",
+    "ticker": "XAUUSD",
+    "signal": "NEUTRAL",
+    "price": "3614.12",
+    "bull_score": 1,
+    "bear_score": 3,
+    "buy_pressure_pct": "45.00",
+    "sell_pressure_pct": "55.00",
+    "rsi": "44.16",
+    "macd_hist": "-0.6205",
     "trend": "DOWN",
     "volume_source": "candle_direction_fallback"
   }
