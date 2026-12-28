@@ -1,14 +1,14 @@
 {
-  "time": "2026-12-28T06:23:35.588Z",
+  "time": "2026-12-28T17:00:07.636Z",
   "ticker": "XAUUSD",
   "signal": "NEUTRAL",
-  "price": "3607.64",
-  "bull_score": 1,
-  "bear_score": 3,
-  "buy_pressure_pct": "40.00",
-  "sell_pressure_pct": "60.00",
-  "rsi": "47.05",
-  "macd_hist": "1.7503",
+  "price": "3588.65",
+  "bull_score": 0,
+  "bear_score": 2,
+  "buy_pressure_pct": "35.00",
+  "sell_pressure_pct": "65.00",
+  "rsi": "44.22",
+  "macd_hist": "0.0462",
   "trend": "DOWN",
   "volume_source": "candle_direction_fallback"
 }
